@@ -4,6 +4,8 @@
 [![python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![license](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
 ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![stars](https://img.shields.io/github/stars/Krish31595/agentwall?style=social)](https://github.com/Krish31595/agentwall)
+[![discussions](https://img.shields.io/badge/discussions-join-blue)](https://github.com/Krish31595/agentwall/discussions)
 
 **A firewall and behaviour monitor for AI agents.** Give every agent its own network segment, keep your API keys out of its reach, and quarantine it automatically when it starts acting against you.
 
